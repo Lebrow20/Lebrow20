@@ -1,8 +1,27 @@
-# RABEMANANTSOA Fanilo Ny Avo
+<h1 align="center">RABEMANANTSOA Fanilo Ny Avo</h1>
 
-**Software Engineer · Full Stack & Mobile** · Antananarivo, Madagascar
+<p align="center">
+  <b>Software Engineer · Full Stack & Mobile</b><br>
+  Antananarivo, Madagascar
+</p>
+
+<p align="center">
+  <a href="https://fanilonyavo.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-1E4D8C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/fanilo-ny-avo-rabemanantsoa-116960280"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:nyavofanilo.rabe@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+---
 
 Software Engineering and Databases engineer (Professional Master's, ENI Fianarantsoa, 2026). I build web and mobile applications with Django, Node.js, React/Next.js and Flutter, and I integrate them with Salesforce through REST and GraphQL APIs. Open to full-time roles, in Madagascar or remote.
+
+## Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,react,nextjs,ts,js,tailwind,django,python,nodejs,express,nestjs,spring,java,postgres,mysql,sqlite,prisma,graphql,rabbitmq,docker,git,github,gitlab" alt="Tech stack">
+</p>
+
+Also: Celery, Salesforce, Riverpod, Fastify, Stripe. AI tools: Claude, Codex, Cursor, Trae, OpenCode.
 
 ## What I've worked on
 
@@ -11,20 +30,6 @@ Software Engineering and Databases engineer (Professional Master's, ENI Fianaran
 - **Waves:** a personal Android music and karaoke player with synchronized lyrics and on-device vocal separation (Flutter, Riverpod, ONNX Runtime).
 - **Hackathons:** 3rd place at Ivo.egnana Tech Meeting (2026), DEVHUNT 5.0 (2025) and Hackmaster (2023).
 
-## Tech stack
+## Certifications
 
-| Area | Tools |
-|---|---|
-| Mobile | Flutter, Dart, Kotlin, Android, Riverpod, sqflite |
-| Front-end | JavaScript, TypeScript, React, Next.js, Tailwind CSS |
-| Back-end | Django (Python), Node.js (Express, Fastify, NestJS), Spring Boot |
-| API & integration | REST, GraphQL, Salesforce, Celery |
-| Databases | PostgreSQL, MySQL, SQLite, Prisma |
-| DevOps | Git, GitHub, GitLab CI/CD, Docker |
-| AI tools | Claude, Codex, Cursor, Trae, OpenCode |
-
-## Get in touch
-
-- Portfolio: [fanilonyavo.netlify.app](https://fanilonyavo.netlify.app/)
-- LinkedIn: [Fanilo Ny Avo RABEMANANTSOA](https://www.linkedin.com/in/fanilo-ny-avo-rabemanantsoa-116960280)
-- Email: [nyavofanilo.rabe@gmail.com](mailto:nyavofanilo.rabe@gmail.com)
+- Orange Digital Center Madagascar: *Build Your Very First Robot from A to Z* (Nov. 2025)
