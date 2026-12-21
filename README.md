@@ -8,12 +8,6 @@
   <a href="mailto:nyavofanilo.rabe@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p align="center">
-  <a href="https://fanilonyavo.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-1E4D8C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/fanilo-ny-avo-rabemanantsoa-116960280"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:nyavofanilo.rabe@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
-
 ---
 
 Software Engineering and Databases engineer (Professional Master's, ENI Fianarantsoa, 2026). I build web and mobile applications with Django, Node.js, React/Next.js and Flutter, and I integrate them with Salesforce through REST and GraphQL APIs. Open to full-time roles, in Madagascar or remote.
