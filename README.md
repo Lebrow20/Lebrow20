@@ -7,7 +7,7 @@ Software Engineering and Databases engineer (Professional Master's, ENI Fianaran
 ## What I've worked on
 
 - **LEMADIO (ADES Madagascar):** sales management for improved cookstoves, synchronized with Salesforce. Flutter mobile apps for sales centres and resellers, plus an orchestration platform for 12 synchronization tasks (Django, Celery, RabbitMQ, React).
-- **Formly:** e-learning platform for trainer certification. Gamification, certificates and Stripe payments (Fastify, Prisma, Next.js).
+- **[Formly](https://formly-app.fr/):** e-learning platform for trainer certification. Gamification, certificates and Stripe payments (Fastify, Prisma, Next.js).
 - **Waves:** a personal Android music and karaoke player with synchronized lyrics and on-device vocal separation (Flutter, Riverpod, ONNX Runtime).
 - **Hackathons:** 3rd place at Ivo.egnana Tech Meeting (2026), DEVHUNT 5.0 (2025) and Hackmaster (2023).
 
