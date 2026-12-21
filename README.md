@@ -1,8 +1,11 @@
-<h1 align="center">RABEMANANTSOA Fanilo Ny Avo</h1>
+<p align="center">
+  <img src="banner.png" alt="RABEMANANTSOA Fanilo Ny Avo, Software Engineer · Full Stack & Mobile" width="100%">
+</p>
 
 <p align="center">
-  <b>Software Engineer · Full Stack & Mobile</b><br>
-  Antananarivo, Madagascar
+  <a href="https://fanilonyavo.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-1E4D8C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/fanilo-ny-avo-rabemanantsoa-116960280"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:nyavofanilo.rabe@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p align="center">
